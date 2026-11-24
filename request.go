@@ -300,3 +300,5 @@ var (
 	OIDNoticeOfGetConnectionID = request.NoticeOfGetConnectionID // 1.3.6.1.4.1.26027.1.6.2
 	OIDNoticeOfPasswordModify  = request.NoticeOfPasswordModify  // 1.3.6.1.4.1.4203.1.11.1
 )
+
+var RequestNames = request.Names
