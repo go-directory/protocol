@@ -7,6 +7,7 @@ types defined throughout the subsections of [§ 4.1 of RFC4511].
 [§ 4.1 of RFC4511]: https://datatracker.ietf.org/doc/html/rfc4511#section-4.1
 */
 type Request interface {
+	DN() LDAPDN // not useful for BIND, ABANDON or EXOP
 	Encode() ([]byte, error)
 	Choice() string
 	Kind() string

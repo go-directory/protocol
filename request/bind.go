@@ -108,6 +108,7 @@ func (_ Bind) Kind() string   { return `request` }
 func (_ Bind) Choice() string { return nameBindChoice }
 func (_ Bind) Tag() int       { return TagBind }
 func (_ Bind) classTag() Tag  { return aTag(classA, true, uint32(TagBind)) }
+func (_ Bind) DN() LDAPDN     { return LDAPDN(``) }
 
 /*
 Encode returns an instance of []byte alongside an error following
@@ -353,6 +354,7 @@ func (_ Unbind) Kind() string   { return `request` }
 func (_ Unbind) Choice() string { return nameUnbindChoice }
 func (_ Unbind) Tag() int       { return TagUnbind }
 func (_ Unbind) classTag() Tag  { return aTag(classA, false, uint32(TagUnbind)) }
+func (_ Unbind) DN() LDAPDN     { return LDAPDN(``) }
 
 /*
 Encode returns an instance of []byte alongside an error following an

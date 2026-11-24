@@ -17,6 +17,7 @@ func (_ Abandon) Tag() int       { return TagAbandon }
 func (_ Abandon) IsProtocolOp()  {}
 func (_ Abandon) IsRequestOp()   {}
 func (_ Abandon) classTag() Tag  { return aTag(classA, false, uint32(TagAbandon)) }
+func (_ Abandon) DN() LDAPDN     { return LDAPDN(``) }
 
 func NewAbandon(id MessageID) Abandon { return Abandon(id) }
 

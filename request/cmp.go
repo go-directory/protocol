@@ -23,6 +23,7 @@ func (_ Compare) classTag() Tag  { return aTag(classA, true, uint32(TagCompare))
 
 func NewCompare() Compare { return Compare{} }
 
+func (r Compare) DN() LDAPDN 			      { return r.Entry }
 func (r *Compare) SetEntry(dn LDAPDN)                 { r.Entry = dn }
 func (r *Compare) SetAVA(ava AttributeValueAssertion) { r.AVA = ava }
 

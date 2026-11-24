@@ -31,6 +31,7 @@ func NewExtended(name LDAPOID, value ...OctetString) Extended {
 	return ext
 }
 
+func (r Extended) DN() LDAPDN { return LDAPDN(``) }
 func (r *Extended) SetName(name LDAPOID)       { r.RequestName = name }
 func (r *Extended) SetValue(value OctetString) { r.RequestValue = &value }
 

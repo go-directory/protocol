@@ -96,6 +96,7 @@ func NewSearch(
 	return srch
 }
 
+func (r Search) DN() LDAPDN 		    { return r.BaseObject }
 func (r *Search) SetBaseObject(base LDAPDN) { r.BaseObject = base }
 
 func (r *Search) SetScope(scope Enumerated) {

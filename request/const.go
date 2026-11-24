@@ -38,3 +38,16 @@ const (
 	nameSearchChoice   = `searchRequest`
 	nameUnbindChoice   = `unbindRequest`
 )
+
+var Names = []string{
+	nameAbandonChoice,
+	nameAddChoice,
+	nameBindChoice,
+	nameCompareChoice,
+	nameDelChoice,
+	nameExtendedChoice,
+	nameModifyChoice,
+	nameModifyDNChoice,
+	nameSearchChoice,
+	nameUnbindChoice,
+}
