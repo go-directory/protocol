@@ -245,3 +245,5 @@ var (
 	NewSearchResultReference = response.NewSearchResultReference
 	NewSearchResultEntry     = response.NewSearchResultEntry
 )
+
+var ResponseNames = response.Names

@@ -33,3 +33,18 @@ const (
 	nameSearchResultDoneChoice      = `searchResDone`
 	nameSearchResultReferenceChoice = `searchResRef`
 )
+
+var Names = []string{
+	nameAddChoice,
+	nameBindChoice,
+	nameCompareChoice,
+	nameDelChoice,
+	nameIntermediateChoice,
+	nameExtendedChoice,
+	nameModifyChoice,
+	nameModifyDNChoice,
+	nameSearchChoice,
+	nameSearchResultEntryChoice,
+	nameSearchResultDoneChoice,
+	nameSearchResultReferenceChoice,
+}
